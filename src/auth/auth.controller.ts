@@ -7,7 +7,7 @@ import { UsersService } from '../users/users.service.js';
 export class AuthController {
   constructor(private readonly authService: AuthService, private readonly userService: UsersService) {}
 
-  @Post()
+  @Post('register')
   register(@Body() registerDto: CreateUserDto){
     return this.userService.createUser(registerDto);
   }

@@ -27,7 +27,7 @@ export class User {
     minlength: 8,
     select: false,
   })
-  passwordHash: string;
+  password: string;
 
   @Prop({ required: true, trim: true })
   phoneNumber: string;
