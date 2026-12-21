@@ -5,9 +5,13 @@ import { User, UserDocument } from './entities/user.entity.js';
 import { Model } from 'mongoose';
 import { InjectModel } from '@nestjs/mongoose';
 import bcrypt from 'bcryptjs';
+import { LoginUserDto } from '../auth/dto/login-user.dto.js';
 
 @Injectable()
 export class UsersService {
+  login(loginDto: LoginUserDto) {
+    throw new Error('Method not implemented.');
+  }
   
   constructor(
     @InjectModel(User.name)

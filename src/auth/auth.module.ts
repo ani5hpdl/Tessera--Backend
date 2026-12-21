@@ -8,7 +8,6 @@ import { UsersModule } from '../users/users.module.js';
 @Module({
   imports: [
     MongooseModule.forFeature([{ name: User.name, schema: UserSchema }]),
-    UsersModule,
   ],
   controllers: [AuthController],
   providers: [AuthService],
